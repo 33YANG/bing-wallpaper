@@ -17,6 +17,8 @@ Main functions:
 
 ## Last Week's Bing Wallpaper Preview
 
+- 20261129 -「 Bridges through time 」 
+  ![Bridges through time](https://bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 - 20261128 -「 Ribbons of gray and gold 」 
   ![Ribbons of gray and gold](https://bing.com/th?id=OHR.FaceCanyon_EN-US6254374163_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 - 20261127 -「 Turkey twins 」 
@@ -31,5 +33,3 @@ Main functions:
   ![Shelter among the waves](https://bing.com/th?id=OHR.JustaHermitage_EN-US0130271816_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 - 20261122 -「 Terracotta dreams 」 
   ![Terracotta dreams](https://bing.com/th?id=OHR.RedNice_EN-US9978351403_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
-- 20261121 -「 Feasting in the fjords 」 
-  ![Feasting in the fjords](https://bing.com/th?id=OHR.Megaptera_EN-US1728719939_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
