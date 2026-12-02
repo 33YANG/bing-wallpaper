@@ -17,6 +17,8 @@ Main functions:
 
 ## Last Week's Bing Wallpaper Preview
 
+- 20261203 -「 Dawn over Valletta 」 
+  ![Dawn over Valletta](https://bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 - 20261202 -「 Home of the emperors 」 
   ![Home of the emperors](https://bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 - 20261201 -「 Skye's sliding landscape 」 
@@ -31,5 +33,3 @@ Main functions:
   ![Turkey twins](https://bing.com/th?id=OHR.WildTom_EN-US1069249609_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 - 20261126 -「 A southwestern snowfall 」 
   ![A southwestern snowfall](https://bing.com/th?id=OHR.SunsetPoint_EN-US0827880440_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
-- 20261125 -「 Autumnal camouflage 」 
-  ![Autumnal camouflage](https://bing.com/th?id=OHR.CairngormsSquirrel_EN-US7053432564_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
