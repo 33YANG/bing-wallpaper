@@ -17,6 +17,8 @@ Main functions:
 
 ## Last Week's Bing Wallpaper Preview
 
+- 20261206 -「 Life along the water's edge 」 
+  ![Life along the water's edge](https://bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 - 20261205 -「 A lasting spot in the wild 」 
   ![A lasting spot in the wild](https://bing.com/th?id=OHR.CheetahLove_EN-US7276134357_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 - 20261204 -「 Rooted in history 」 
@@ -31,5 +33,3 @@ Main functions:
   ![Skimming the sea](https://bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 - 20261129 -「 Bridges through time 」 
   ![Bridges through time](https://bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
-- 20261128 -「 Ribbons of gray and gold 」 
-  ![Ribbons of gray and gold](https://bing.com/th?id=OHR.FaceCanyon_EN-US6254374163_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
