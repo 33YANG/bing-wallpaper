@@ -17,6 +17,8 @@ Main functions:
 
 ## Last Week's Bing Wallpaper Preview
 
+- 20261207 -「 Storybook panorama 」 
+  ![Storybook panorama](https://bing.com/th?id=OHR.BlueDanube_EN-US7561156212_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 - 20261206 -「 Life along the water's edge 」 
   ![Life along the water's edge](https://bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 - 20261205 -「 A lasting spot in the wild 」 
@@ -31,5 +33,3 @@ Main functions:
   ![Skye's sliding landscape](https://bing.com/th?id=OHR.QuiraingSkye_EN-US6751305839_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 - 20261130 -「 Skimming the sea 」 
   ![Skimming the sea](https://bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
-- 20261129 -「 Bridges through time 」 
-  ![Bridges through time](https://bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
