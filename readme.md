@@ -17,6 +17,8 @@ Main functions:
 
 ## Last Week's Bing Wallpaper Preview
 
+- 20261210 -「 The golden glow of history 」 
+  ![The golden glow of history](https://bing.com/th?id=OHR.TempleApollo_EN-US8056177686_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 - 20261209 -「 Dance of the Northern Lights 」 
   ![Dance of the Northern Lights](https://bing.com/th?id=OHR.LaplandTree_EN-US7910101091_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 - 20261208 -「 A day of infamy 」 
@@ -31,5 +33,3 @@ Main functions:
   ![Rooted in history](https://bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 - 20261203 -「 Dawn over Valletta 」 
   ![Dawn over Valletta](https://bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
-- 20261202 -「 Home of the emperors 」 
-  ![Home of the emperors](https://bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
