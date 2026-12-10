@@ -17,6 +17,8 @@ Main functions:
 
 ## Last Week's Bing Wallpaper Preview
 
+- 20261211 -「 Breath of the wild 」 
+  ![Breath of the wild](https://bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 - 20261210 -「 The golden glow of history 」 
   ![The golden glow of history](https://bing.com/th?id=OHR.TempleApollo_EN-US8056177686_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 - 20261209 -「 Dance of the Northern Lights 」 
@@ -31,5 +33,3 @@ Main functions:
   ![A lasting spot in the wild](https://bing.com/th?id=OHR.CheetahLove_EN-US7276134357_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 - 20261204 -「 Rooted in history 」 
   ![Rooted in history](https://bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
-- 20261203 -「 Dawn over Valletta 」 
-  ![Dawn over Valletta](https://bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
