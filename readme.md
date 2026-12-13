@@ -17,6 +17,8 @@ Main functions:
 
 ## Last Week's Bing Wallpaper Preview
 
+- 20261214 -「 Small but sturdy 」 
+  ![Small but sturdy](https://bing.com/th?id=OHR.FourGait_EN-US3037551528_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 - 20261213 -「 Hailing a holiday favorite 」 
   ![Hailing a holiday favorite](https://bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 - 20261212 -「 Celebrating nature's giants 」 
@@ -31,5 +33,3 @@ Main functions:
   ![A day of infamy](https://bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 - 20261207 -「 Storybook panorama 」 
   ![Storybook panorama](https://bing.com/th?id=OHR.BlueDanube_EN-US7561156212_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
-- 20261206 -「 Life along the water's edge 」 
-  ![Life along the water's edge](https://bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
