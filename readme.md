@@ -17,6 +17,8 @@ Main functions:
 
 ## Last Week's Bing Wallpaper Preview
 
+- 20261218 -「 Taking the scenic route 」 
+  ![Taking the scenic route](https://bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 - 20261217 -「 Snow and alpenglow 」 
   ![Snow and alpenglow](https://bing.com/th?id=OHR.Pokljuka_EN-US7749486814_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 - 20261216 -「 Aglow in the Black Forest 」 
@@ -31,5 +33,3 @@ Main functions:
   ![Celebrating nature's giants](https://bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 - 20261211 -「 Breath of the wild 」 
   ![Breath of the wild](https://bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
-- 20261210 -「 The golden glow of history 」 
-  ![The golden glow of history](https://bing.com/th?id=OHR.TempleApollo_EN-US8056177686_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
