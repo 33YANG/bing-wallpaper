@@ -17,19 +17,19 @@ Main functions:
 
 ## Last Week's Bing Wallpaper Preview
 
+- 20261221 -「 Warming up the polar night 」 
+  ![Warming up the polar night](https://bing.com/th?id=OHR.Hamnoy_EN-US3177203529_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 - 20261220 -「 A black and white winter 」 
-  ![A black and white winter](https://bing.com/th?id=OHR.Ailuropoda_EN-CA4552764510_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+  ![A black and white winter](https://bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 - 20261219 -「 The glow of inspiration 」 
-  ![The glow of inspiration](https://bing.com/th?id=OHR.PortoVenere_EN-CA4367846440_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+  ![The glow of inspiration](https://bing.com/th?id=OHR.PortoVenere_EN-US4168711770_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 - 20261218 -「 Taking the scenic route 」 
-  ![Taking the scenic route](https://bing.com/th?id=OHR.TadamiLineTrain_EN-CA7571627233_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+  ![Taking the scenic route](https://bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 - 20261217 -「 Snow and alpenglow 」 
-  ![Snow and alpenglow](https://bing.com/th?id=OHR.Pokljuka_EN-CA7289460482_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+  ![Snow and alpenglow](https://bing.com/th?id=OHR.Pokljuka_EN-US7749486814_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 - 20261216 -「 Aglow in the Black Forest 」 
-  ![Aglow in the Black Forest](https://bing.com/th?id=OHR.BlackForest_EN-CA3793679813_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+  ![Aglow in the Black Forest](https://bing.com/th?id=OHR.BlackForest_EN-US3776423690_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 - 20261215 -「 Birdwatchers assemble! 」 
-  ![Birdwatchers assemble!](https://bing.com/th?id=OHR.CarduelisFlammea_EN-CA3616305370_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+  ![Birdwatchers assemble!](https://bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 - 20261214 -「 Small but sturdy 」 
-  ![Small but sturdy](https://bing.com/th?id=OHR.FourGait_EN-CA3451376310_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
-- 20261213 -「 Hailing a holiday favourite 」 
-  ![Hailing a holiday favourite](https://bing.com/th?id=OHR.PoinsettiaSparkle_EN-CA3231349347_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+  ![Small but sturdy](https://bing.com/th?id=OHR.FourGait_EN-US3037551528_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
