@@ -17,6 +17,8 @@ Main functions:
 
 ## Last Week's Bing Wallpaper Preview
 
+- 20261222 -「 Golden light on the longest night 」 
+  ![Golden light on the longest night](https://bing.com/th?id=OHR.KunmingSolstice_EN-US5747347508_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 - 20261221 -「 Warming up the polar night 」 
   ![Warming up the polar night](https://bing.com/th?id=OHR.Hamnoy_EN-US3177203529_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 - 20261220 -「 A black and white winter 」 
@@ -31,5 +33,3 @@ Main functions:
   ![Aglow in the Black Forest](https://bing.com/th?id=OHR.BlackForest_EN-US3776423690_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 - 20261215 -「 Birdwatchers assemble! 」 
   ![Birdwatchers assemble!](https://bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
-- 20261214 -「 Small but sturdy 」 
-  ![Small but sturdy](https://bing.com/th?id=OHR.FourGait_EN-US3037551528_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
