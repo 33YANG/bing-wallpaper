@@ -17,6 +17,8 @@ Main functions:
 
 ## Last Week's Bing Wallpaper Preview
 
+- 20261224 -「 Wrapped in lights 」 
+  ![Wrapped in lights](https://bing.com/th?id=OHR.EdinburghHoliday_EN-US6050853867_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 - 20261223 -「 A nub of holiday magic 」 
   ![A nub of holiday magic](https://bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 - 20261222 -「 Golden light on the longest night 」 
@@ -31,5 +33,3 @@ Main functions:
   ![Taking the scenic route](https://bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 - 20261217 -「 Snow and alpenglow 」 
   ![Snow and alpenglow](https://bing.com/th?id=OHR.Pokljuka_EN-US7749486814_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
-- 20261216 -「 Aglow in the Black Forest 」 
-  ![Aglow in the Black Forest](https://bing.com/th?id=OHR.BlackForest_EN-US3776423690_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
