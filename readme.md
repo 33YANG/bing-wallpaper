@@ -17,6 +17,8 @@ Main functions:
 
 ## Last Week's Bing Wallpaper Preview
 
+- 20261226 -「 Happy holidays! 」 
+  ![Happy holidays!](https://bing.com/th?id=OHR.LittleReindeer_EN-US1060802126_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 - 20261225 -「 'Twas the night before Christmas 」 
   !['Twas the night before Christmas](https://bing.com/th?id=OHR.SantaStockings_EN-US6378140542_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 - 20261224 -「 Wrapped in lights 」 
@@ -31,5 +33,3 @@ Main functions:
   ![A black and white winter](https://bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 - 20261219 -「 The glow of inspiration 」 
   ![The glow of inspiration](https://bing.com/th?id=OHR.PortoVenere_EN-US4168711770_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
-- 20261218 -「 Taking the scenic route 」 
-  ![Taking the scenic route](https://bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
