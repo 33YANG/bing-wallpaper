@@ -17,6 +17,8 @@ Main functions:
 
 ## Last Week's Bing Wallpaper Preview
 
+- 20261229 -「 Carved in sandstone 」 
+  ![Carved in sandstone](https://bing.com/th?id=OHR.GwaliorTemple_EN-US3688152393_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 - 20261228 -「 Where icebergs are born 」 
   ![Where icebergs are born](https://bing.com/th?id=OHR.GreenlandAurora_EN-US2568210084_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 - 20261227 -「 A breath of fresh air 」 
@@ -31,5 +33,3 @@ Main functions:
   ![A nub of holiday magic](https://bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 - 20261222 -「 Golden light on the longest night 」 
   ![Golden light on the longest night](https://bing.com/th?id=OHR.KunmingSolstice_EN-US5747347508_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
-- 20261221 -「 Warming up the polar night 」 
-  ![Warming up the polar night](https://bing.com/th?id=OHR.Hamnoy_EN-US3177203529_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
