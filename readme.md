@@ -17,6 +17,8 @@ Main functions:
 
 ## Last Week's Bing Wallpaper Preview
 
+- 20261231 -「 A fortress in the sky 」 
+  ![A fortress in the sky](https://bing.com/th?id=OHR.CastleCalascio_EN-US8069987053_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 - 20261230 -「 A taste of the Chocolate Hills 」 
   ![A taste of the Chocolate Hills](https://bing.com/th?id=OHR.BoholHills_EN-US7945485029_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 - 20261229 -「 Carved in sandstone 」 
@@ -31,5 +33,3 @@ Main functions:
   !['Twas the night before Christmas](https://bing.com/th?id=OHR.SantaStockings_EN-US6378140542_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 - 20261224 -「 Wrapped in lights 」 
   ![Wrapped in lights](https://bing.com/th?id=OHR.EdinburghHoliday_EN-US6050853867_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
-- 20261223 -「 A nub of holiday magic 」 
-  ![A nub of holiday magic](https://bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
