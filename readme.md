@@ -17,6 +17,8 @@ Main functions:
 
 ## Last Week's Bing Wallpaper Preview
 
+- 20270102 -「 New Year naps 」 
+  ![New Year naps](https://bing.com/th?id=OHR.TreeLions_EN-US3182095366_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 - 20270101 -「 Goodbye 2026! 」 
   ![Goodbye 2026!](https://bing.com/th?id=OHR.LondonNYE_EN-US8154555850_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 - 20261231 -「 A fortress in the sky 」 
@@ -31,5 +33,3 @@ Main functions:
   ![A breath of fresh air](https://bing.com/th?id=OHR.DerbyshireSnow_EN-US7703222038_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 - 20261226 -「 Happy holidays! 」 
   ![Happy holidays!](https://bing.com/th?id=OHR.LittleReindeer_EN-US1060802126_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
-- 20261225 -「 'Twas the night before Christmas 」 
-  !['Twas the night before Christmas](https://bing.com/th?id=OHR.SantaStockings_EN-US6378140542_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
